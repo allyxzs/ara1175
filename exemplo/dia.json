@@ -1,0 +1,46 @@
+{
+  "activities": [
+    {
+      "name": "Deep work block",
+      "kind": "focus",
+      "minutes": 90,
+      "energy": 7,
+      "sensory": 3
+    },
+    {
+      "name": "Team meeting",
+      "kind": "social",
+      "minutes": 60,
+      "energy": 6,
+      "sensory": 8
+    },
+    {
+      "name": "Supermarket run",
+      "kind": "errand",
+      "minutes": 45,
+      "energy": 5,
+      "sensory": 9
+    },
+    {
+      "name": "Quiet rest",
+      "kind": "rest",
+      "minutes": 60,
+      "energy": 1,
+      "sensory": 1
+    },
+    {
+      "name": "Drawing",
+      "kind": "creative",
+      "minutes": 50,
+      "energy": 3,
+      "sensory": 2
+    },
+    {
+      "name": "Evening walk",
+      "kind": "rest",
+      "minutes": 30,
+      "energy": 2,
+      "sensory": 3
+    }
+  ]
+}

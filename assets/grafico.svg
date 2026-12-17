@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img" aria-label="Activity load">
+<rect width="880" height="480" fill="#150e2e"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#f3efff">ARA 1175 — Activity load (energy + sensory)</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#ddd0ff">Deep work block</text><rect x="300" y="86" width="430.0" height="34" rx="9" fill="#a78bfa"/><text x="742.0" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">8.10 focus</text>
+<text x="40" y="170" font-family="monospace" font-size="16" fill="#ddd0ff">Team meeting</text><rect x="300" y="148" width="361.0" height="34" rx="9" fill="#a78bfa"/><text x="673.0" y="170" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.80 social</text>
+<text x="40" y="232" font-family="monospace" font-size="16" fill="#ddd0ff">Supermarket run</text><rect x="300" y="210" width="262.8" height="34" rx="9" fill="#a78bfa"/><text x="574.8" y="232" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">4.95 errand</text>
+<text x="40" y="294" font-family="monospace" font-size="16" fill="#ddd0ff">Drawing</text><rect x="300" y="272" width="115.2" height="34" rx="9" fill="#a78bfa"/><text x="427.2" y="294" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.17 creative</text>
+<text x="40" y="356" font-family="monospace" font-size="16" fill="#ddd0ff">Evening walk</text><rect x="300" y="334" width="63.7" height="34" rx="9" fill="#a78bfa"/><text x="375.7" y="356" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1.20 rest</text>
+<text x="40" y="418" font-family="monospace" font-size="16" fill="#ddd0ff">Quiet rest</text><rect x="300" y="396" width="53.1" height="34" rx="9" fill="#a78bfa"/><text x="365.1" y="418" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1.00 rest</text>
+</svg>
